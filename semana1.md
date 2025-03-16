@@ -3,3 +3,5 @@
 [propuesta individual para el proyecto del curso.docx](https://github.com/user-attachments/files/19268771/propuesta.individual.para.el.proyecto.del.curso.docx)
 # entregable propuesta individual Nicolás: 
 [Propuesta Individual.docx](https://github.com/user-attachments/files/19273573/Propuesta.Individual.docx)
+# entregable propuesta individual Santiago:
+[idea.de.proyecto.pdf](https://github.com/user-attachments/files/19273593/idea.de.proyecto.pdf)
