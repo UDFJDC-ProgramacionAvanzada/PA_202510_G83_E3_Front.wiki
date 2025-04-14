@@ -13,4 +13,4 @@
 **Mockup individual/HU Santiago Vargas**: https://www.figma.com/design/C3yeARv3KiTdvUCqenIgTA/mockap-principal?node-id=0-1&t=cdftyfxFtBIyVaqV-1
 
 # **Mockup Consolidado**
-## ---
+## https://www.figma.com/design/fhOkLWD85awS5LzjWXPk8m/MercaU?node-id=4-11&t=pnOv5T4g3PXqypza-1
